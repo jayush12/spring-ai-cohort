@@ -1,0 +1,13 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: spring-ai
+  ai:
+    grok:
+      base-url: "https://api.grok.com/v1"
+      api-key: ${GROK_API_KEY}
+      model: "grok-4.7"
+    openai:
+      api-key: ${OPENAI_API_KEY:not-set}
